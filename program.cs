@@ -96,10 +96,23 @@ do
     }
 } while (!medioValido);
 
-Console.WriteLine($"Productos cargados: {cantidadProductos}");
+// Ticket final: la línea de guiones se genera con un for
+string linea = "";
+for (int i = 0; i < 30; i++)
+{
+    linea += "-";
+}
+
+Console.WriteLine(linea);
+Console.WriteLine($"       {NombreComercio}");
+Console.WriteLine(linea);
+Console.WriteLine($"Cajero: {cajero}");
+Console.WriteLine($"Productos: {cantidadProductos}");
 Console.WriteLine($"Subtotal: {subtotal}");
 Console.WriteLine($"Descuento: {descuento}");
 Console.WriteLine($"Recargo: {recargo}");
-Console.WriteLine($"Total: {total}");
+Console.WriteLine(linea);
+Console.WriteLine($"TOTAL: {total}");
+Console.WriteLine(linea);
 
 Console.ReadLine();
